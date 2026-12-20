@@ -1,2 +1,58 @@
-# SANTOSHBISHOYI-HTML-Projects
-Practical HTML, CSS and JavaScript mini projects for learning and everyday problem solving.
+# SANTOSHBISHOYI HTML Projects
+
+50 independent mini projects and runnable examples for computer learning. Each folder has practical instructions and sample output. These are educational examples, not production software.
+
+| Project | Purpose | Run / source |
+|---|---|---|
+| [Typing Speed Estimator](projects/typing-speed/README.md) | Estimate words per minute. | [Play](https://bishoyisantosh.github.io/project-collection/html/typing-speed/) · [Source](projects/typing-speed/index.html) |
+| [Storage Unit Converter](projects/storage-converter/README.md) | Convert GiB to MiB using binary units. | [Play](https://bishoyisantosh.github.io/project-collection/html/storage-converter/) · [Source](projects/storage-converter/index.html) |
+| [Image Aspect Ratio](projects/image-ratio/README.md) | Reduce image dimensions to their simplest ratio. | [Play](https://bishoyisantosh.github.io/project-collection/html/image-ratio/) · [Source](projects/image-ratio/index.html) |
+| [Print Cost Calculator](projects/print-cost/README.md) | Estimate total printing cost. | [Play](https://bishoyisantosh.github.io/project-collection/html/print-cost/) · [Source](projects/print-cost/index.html) |
+| [Meeting Room Capacity](projects/meeting-capacity/README.md) | Count available seats before a workshop. | [Play](https://bishoyisantosh.github.io/project-collection/html/meeting-capacity/) · [Source](projects/meeting-capacity/index.html) |
+| [Screen Pixel Counter](projects/screen-pixels/README.md) | Calculate number of screen pixels. | [Play](https://bishoyisantosh.github.io/project-collection/html/screen-pixels/) · [Source](projects/screen-pixels/index.html) |
+| [Lesson Time Planner](projects/lesson-clock/README.md) | Plan whole lessons within a time window. | [Play](https://bishoyisantosh.github.io/project-collection/html/lesson-clock/) · [Source](projects/lesson-clock/index.html) |
+| [UPS Load Estimator](projects/ups-capacity/README.md) | Ideal backup minutes before efficiency losses. | [Play](https://bishoyisantosh.github.io/project-collection/html/ups-capacity/) · [Source](projects/ups-capacity/index.html) |
+| [Network Transfer Estimate](projects/network-throughput/README.md) | Estimate transfer seconds at constant throughput. | [Play](https://bishoyisantosh.github.io/project-collection/html/network-throughput/) · [Source](projects/network-throughput/index.html) |
+| [Attendance Percentage](projects/attendance-rate/README.md) | Check attendance from session totals. | [Play](https://bishoyisantosh.github.io/project-collection/html/attendance-rate/) · [Source](projects/attendance-rate/index.html) |
+| [Paper Ream Planner](projects/paper-bundles/README.md) | Calculate whole reams needed. | [Play](https://bishoyisantosh.github.io/project-collection/html/paper-bundles/) · [Source](projects/paper-bundles/index.html) |
+| [Classroom Group Remainder](projects/classroom-split/README.md) | See remainder after forming equal groups. | [Play](https://bishoyisantosh.github.io/project-collection/html/classroom-split/) · [Source](projects/classroom-split/index.html) |
+| [Battery Usage](projects/battery-percentage/README.md) | Calculate percentage points consumed. | [Play](https://bishoyisantosh.github.io/project-collection/html/battery-percentage/) · [Source](projects/battery-percentage/index.html) |
+| [Pixel Density Explorer](projects/pixel-density/README.md) | Calculate pixels per inch along one edge. | [Play](https://bishoyisantosh.github.io/project-collection/html/pixel-density/) · [Source](projects/pixel-density/index.html) |
+| [Disk Free Space](projects/disk-free/README.md) | Calculate remaining storage. | [Play](https://bishoyisantosh.github.io/project-collection/html/disk-free/) · [Source](projects/disk-free/index.html) |
+| [Invoice Line Total](projects/invoice-total/README.md) | Compute an invoice line amount before taxes. | [Play](https://bishoyisantosh.github.io/project-collection/html/invoice-total/) · [Source](projects/invoice-total/index.html) |
+| [Exam Allocation](projects/exam-duration/README.md) | Calculate average minutes per question. | [Play](https://bishoyisantosh.github.io/project-collection/html/exam-duration/) · [Source](projects/exam-duration/index.html) |
+| [Batch Label Generator](projects/batch-labels/README.md) | Generate up to 100 sequential lab IDs. | [Play](https://bishoyisantosh.github.io/project-collection/html/batch-labels/) · [Source](projects/batch-labels/index.html) |
+| [Clock Hand Angle](projects/clock-angle/README.md) | Find the smaller angle between clock hands. | [Play](https://bishoyisantosh.github.io/project-collection/html/clock-angle/) · [Source](projects/clock-angle/index.html) |
+| [Notice Board Border](projects/rectangle-border/README.md) | Calculate border length. | [Play](https://bishoyisantosh.github.io/project-collection/html/rectangle-border/) · [Source](projects/rectangle-border/index.html) |
+| [Floor Tile Estimate](projects/tile-count/README.md) | Estimate tiles ignoring cutting waste. | [Play](https://bishoyisantosh.github.io/project-collection/html/tile-count/) · [Source](projects/tile-count/index.html) |
+| [Decimal to Binary](projects/bit-pattern/README.md) | Inspect a base-two representation. | [Play](https://bishoyisantosh.github.io/project-collection/html/bit-pattern/) · [Source](projects/bit-pattern/index.html) |
+| [Hexadecimal Explorer](projects/hex-code/README.md) | Convert decimal to hexadecimal. | [Play](https://bishoyisantosh.github.io/project-collection/html/hex-code/) · [Source](projects/hex-code/index.html) |
+| [RGB Hex Builder](projects/rgb-hex/README.md) | Build a CSS hexadecimal color. | [Play](https://bishoyisantosh.github.io/project-collection/html/rgb-hex/) · [Source](projects/rgb-hex/index.html) |
+| [Byte Checksum](projects/checksum-byte/README.md) | Calculate an 8-bit sum checksum. | [Play](https://bishoyisantosh.github.io/project-collection/html/checksum-byte/) · [Source](projects/checksum-byte/index.html) |
+| [Bit Mask Inspector](projects/mask-bits/README.md) | See bitwise AND on small integers. | [Play](https://bishoyisantosh.github.io/project-collection/html/mask-bits/) · [Source](projects/mask-bits/index.html) |
+| [Rounding Practice](projects/decimal-round/README.md) | Display a fraction to three decimal places. | [Play](https://bishoyisantosh.github.io/project-collection/html/decimal-round/) · [Source](projects/decimal-round/index.html) |
+| [Word Count Workspace](projects/word-count/README.md) | Count whitespace-separated words. | [Play](https://bishoyisantosh.github.io/project-collection/html/word-count/) · [Source](projects/word-count/index.html) |
+| [Case Converter](projects/letter-case/README.md) | Convert text to upper and lower case. | [Play](https://bishoyisantosh.github.io/project-collection/html/letter-case/) · [Source](projects/letter-case/index.html) |
+| [Character Counter](projects/character-count/README.md) | Count Unicode code points. | [Play](https://bishoyisantosh.github.io/project-collection/html/character-count/) · [Source](projects/character-count/index.html) |
+| [Whitespace Cleaner](projects/trim-text/README.md) | Normalize spaces in a text field. | [Play](https://bishoyisantosh.github.io/project-collection/html/trim-text/) · [Source](projects/trim-text/index.html) |
+| [Page Slug Builder](projects/slug-builder/README.md) | Make a simple ASCII URL slug. | [Play](https://bishoyisantosh.github.io/project-collection/html/slug-builder/) · [Source](projects/slug-builder/index.html) |
+| [Initials Maker](projects/initial-maker/README.md) | Generate short initials from example text. | [Play](https://bishoyisantosh.github.io/project-collection/html/initial-maker/) · [Source](projects/initial-maker/index.html) |
+| [Text Reversal](projects/reverse-text/README.md) | Reverse text by Unicode code point. | [Play](https://bishoyisantosh.github.io/project-collection/html/reverse-text/) · [Source](projects/reverse-text/index.html) |
+| [Line Counter](projects/line-count/README.md) | Count lines in pasted text. | [Play](https://bishoyisantosh.github.io/project-collection/html/line-count/) · [Source](projects/line-count/index.html) |
+| [Comma Item Counter](projects/comma-count/README.md) | Count nonempty comma-delimited items. | [Play](https://bishoyisantosh.github.io/project-collection/html/comma-count/) · [Source](projects/comma-count/index.html) |
+| [Unique List Cleaner](projects/unique-items/README.md) | Remove repeated list entries. | [Play](https://bishoyisantosh.github.io/project-collection/html/unique-items/) · [Source](projects/unique-items/index.html) |
+| [Alphabetical List Order](projects/alphabet-order/README.md) | Order text values alphabetically. | [Play](https://bishoyisantosh.github.io/project-collection/html/alphabet-order/) · [Source](projects/alphabet-order/index.html) |
+| [Filename Length Check](projects/filename-length/README.md) | Check a suggested local naming convention. | [Play](https://bishoyisantosh.github.io/project-collection/html/filename-length/) · [Source](projects/filename-length/index.html) |
+| [File Type Recognition](projects/extension-check/README.md) | Identify a few common types by extension only. | [Play](https://bishoyisantosh.github.io/project-collection/html/extension-check/) · [Source](projects/extension-check/index.html) |
+| [CSV Header Inspector](projects/csv-columns/README.md) | Count columns in a simple unquoted header. | [Play](https://bishoyisantosh.github.io/project-collection/html/csv-columns/) · [Source](projects/csv-columns/index.html) |
+| [URL Component Encoder](projects/url-encoding/README.md) | Encode text safely for a URL component. | [Play](https://bishoyisantosh.github.io/project-collection/html/url-encoding/) · [Source](projects/url-encoding/index.html) |
+| [Unicode Code Point Inspector](projects/unicode-inspector/README.md) | Inspect the first character code point. | [Play](https://bishoyisantosh.github.io/project-collection/html/unicode-inspector/) · [Source](projects/unicode-inspector/index.html) |
+| [Word Search in Text](projects/word-search/README.md) | Check whether a term occurs in a phrase. | [Play](https://bishoyisantosh.github.io/project-collection/html/word-search/) · [Source](projects/word-search/index.html) |
+| [Identifier Prefix Checker](projects/prefix-check/README.md) | Check a sample asset ID prefix. | [Play](https://bishoyisantosh.github.io/project-collection/html/prefix-check/) · [Source](projects/prefix-check/index.html) |
+| [Filename Suffix Checker](projects/suffix-check/README.md) | Test a filename suffix. | [Play](https://bishoyisantosh.github.io/project-collection/html/suffix-check/) · [Source](projects/suffix-check/index.html) |
+| [Text Repeater](projects/text-repeat/README.md) | Repeat a string up to 30 times. | [Play](https://bishoyisantosh.github.io/project-collection/html/text-repeat/) · [Source](projects/text-repeat/index.html) |
+| [Black White Text Contrast](projects/color-contrast/README.md) | Choose the higher contrast black or white text for grayscale. | [Play](https://bishoyisantosh.github.io/project-collection/html/color-contrast/) · [Source](projects/color-contrast/index.html) |
+| [ISO Date Ordering](projects/date-order/README.md) | Compare two ISO-formatted date strings. | [Play](https://bishoyisantosh.github.io/project-collection/html/date-order/) · [Source](projects/date-order/index.html) |
+| [Sentence Punctuation](projects/sentence-ending/README.md) | Check whether a sample sentence ends with punctuation. | [Play](https://bishoyisantosh.github.io/project-collection/html/sentence-ending/) · [Source](projects/sentence-ending/index.html) |
+
+Maintained under the Santosh Bishoyi learning collection.
